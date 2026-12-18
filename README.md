@@ -7,6 +7,10 @@
 ## Description
 Outils légers de suivi énergétique et environnemental.
 
+## Suivi électrique local
+
+Le script [`scripts/suivi_electricite.py`](scripts/suivi_electricite.py) calcule hors ligne la consommation entre relevés successifs d'un même compteur. Exemple fictif : `python scripts/suivi_electricite.py examples/releves-exemple.csv`. Mode d'emploi, confidentialité et limites : [`docs/SUIVI-ELECTRICITE.md`](docs/SUIVI-ELECTRICITE.md).
+
 ## Domaines / Métiers / Consoles concernés
 - Techniciens énergie
 - éboueurs
@@ -22,7 +26,7 @@ Outils légers de suivi énergétique et environnemental.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Le suivi de relevés est disponible; les autres fonctionnalités restent prévues.
 
 ## Classement et suivi
 
@@ -44,5 +48,5 @@ Outils légers de suivi énergétique et environnemental.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Le suivi électrique ci-dessus est disponible; déchets et empreinte carbone restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
